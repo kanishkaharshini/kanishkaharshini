@@ -1,11 +1,13 @@
-# Hi, I'm Kanishka Harshini 👋
+# Kanishka Harshini
 
-🎓 Computer Science Engineering Student
+Computer Science Engineering student and aspiring network and security engineer. I also work with AI and machine learning.
 
-☁️ Aspiring Network and Security Engineer
+## Projects
 
-🤖 AI & Machine Learning, Digital Media Enthusiast
+- [QueryCraft](https://github.com/kanishkaharshini/QueryCraft): ask a database questions in plain English and get safe, read-only SQL. [Live demo](https://query-craft-brown.vercel.app)
+- [Image to PDF](https://github.com/kanishkaharshini/image-to-pdf): a Flask app that combines images into one PDF
+- [Rasam scroll animation](https://github.com/kanishkaharshini/rasam-scroll-animation): a scroll-driven recipe page in React and GSAP
 
-## Connect with Me
+## Contact
 
-- kanishkaharshini20@gmail.com
+kanishkaharshini20@gmail.com
